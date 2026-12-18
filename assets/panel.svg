@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="140" viewBox="0 0 240 140">
+<defs>
+ <linearGradient id="ink" x1="0" x2="1" y1="0" y2=".6"><stop stop-color="#81f0ca"/><stop offset="1" stop-color="#f8fff8"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#81f0ca" stop-opacity=".24"/><stop offset="1" stop-color="#81f0ca" stop-opacity=".045"/></radialGradient>
+ <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#81f0ca" opacity=".125" stroke-width="1.6" fill="none"/></pattern>
+</defs>
+<path d="M0 0h240v140H0z" fill="#08161a"/><path d="M0 0h240v140H0z" fill="url(#light)"/><path d="M0 0h240v140H0z" fill="url(#grid)"/>
+<rect x="34" y="23" width="172" height="96" rx="8" fill="#062227" stroke="#438982" stroke-width="2"/>
+<path d="M34 41H206" stroke="#438982"/>
+<path stroke="#78e1be" stroke-width="4" d="M46 32h5m5 0h5m5 0h5"/>
+<g fill="none" stroke="#2b5d58" stroke-width="1"><path d="M50 63H190M50 80H190M50 97H190M77 50v56M108 50v56M139 50v56M170 50v56"/></g>
+<path d="M50 102H68L80 76L90 86L108 54L120 81L131 70L145 88L159 64H186" stroke="url(#ink)" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle r="5" cx="186" cy="64" fill="#ffb57d"/><path d="M128 102h22m5 0h22m5 0h10" stroke="#ffb57d" stroke-width="5"/>
+<path d="M11 20v-9h9m200 0h9v9m0 100v9h-9m-200 0h-9v-9" opacity=".8" fill="none" stroke="#81f0ca" stroke-width="1.5"/>
+</svg>
